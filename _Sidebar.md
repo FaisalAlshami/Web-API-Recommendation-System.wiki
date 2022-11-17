@@ -1,1 +1,1 @@
-zvsgsdg
+Mashups are web applications that compose existing web APIs in an agile manner. Mashup technology helps shorten development periods and enhance the scalability of web applications[3]. Due to these advantages and the above advantages, several online mashups and web API repositories, such as www.programmableweb.com, have been established. These repositories have various published web APIs, which developers can use to create mashup solutions. For example, www.programmableweb.com has 19,669 web APIs belonging to more than 400 predefined categories as of October 2018[4]. 
